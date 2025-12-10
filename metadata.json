@@ -1,0 +1,7 @@
+{
+  "name": "DeclutterAI",
+  "description": "Transform your messy rooms into organized sanctuaries with AI-powered analysis and decluttering plans.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
